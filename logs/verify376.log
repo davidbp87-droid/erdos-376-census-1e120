@@ -1,0 +1,5 @@
+brute Legendre scan 0..200000: 13 values
+alt search: 95861 values incl 0, 23977464 nodes, 570.4s
+Legendre check passed for all 81587 extension values
+negative controls rejected as required: 5
+PASS verify376

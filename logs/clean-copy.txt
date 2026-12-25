@@ -1,0 +1,4 @@
+Clean-copy test 2026-12-25: package copied to /tmp/clean-376, data/ removed, then:
+  nice -n 19 python3 solve376.py
+  nice -n 19 python3 verify376.py
+Result: PASS solve376 / PASS verify376 (ALL_CLEAN_COPY_PASS)
