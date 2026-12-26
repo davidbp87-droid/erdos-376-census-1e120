@@ -1,5 +1,8 @@
 # Erdős Problem #376 — exhaustive census of n ≤ 10^120 with gcd(binomial(2n,n), 105) = 1
 
+> **Correction / citation update (2026-12-26).** This is **not new** (submission m46mjk): K. D. Amodei, Zenodo record 24895098 (6 December 2026), already gave the same figure, and a 24 December 2026 submission goes to 10^200. Present this package as an independent confirmation only; all 'new values'/'extension is new' wording below is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Status: PARTIAL finite result. This is not a complete solution of Erdős
 Problem #376 and is not prize-eligible.** Whether there are infinitely many
 such n remains open (Graham offered $1000 for settling finiteness vs
@@ -24,9 +27,9 @@ Exhaustive enumeration gives, including n = 0:
 - **95,861 values n ≤ 10^120** (95,860 positive);
 - A(10^100) = 14,273 positive, reproducing the previously published census
   exactly (count and SHA-256 of the value list both match);
-- **81,587 new values in (10^100, 10^120]**, listed in
+- **81,587 values (not new; see correction above) in (10^100, 10^120]**, listed in
   `data/extension_1e100_to_1e120.txt`;
-- first new value:
+- first value in the interval:
   18094697747096235766302058692996337413221732136981477790899093816219260589526431650221395326525412627
 - largest value ≤ 10^120:
   30692244084314104463565956540148888038621854333572587176001707775680984178908676909714901623758772844402810883910179651
@@ -43,7 +46,7 @@ Prior frontier: OEIS A030979's b-file (Links, accessed 2026-12-25) is
 complete through 10^100 with 14,274 terms including 0 (table by Jayson
 Croom; first 1,374 terms from Christopher E. Thompson, complete through
 10^70). The erdosproblemaday working report on #376 (2026-07-28) computed
-the same census through 10^100. The extension to 10^120 is new relative to
+the same census through 10^100. The extension to 10^120 is an independent confirmation relative to
 that public table; no claim is made that no private computation exists.
 A finite census, however long, does not decide infinitude.
 

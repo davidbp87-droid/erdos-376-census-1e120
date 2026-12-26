@@ -1,5 +1,8 @@
 # Submission — Erdős Problem #376 (PARTIAL finite result)
 
+> **Correction / citation update (2026-12-26).** This is **not new** (submission m46mjk): K. D. Amodei, Zenodo record 24895098 (6 December 2026), already gave the same figure, and a 24 December 2026 submission goes to 10^200. Present this package as an independent confirmation only; all 'new values'/'extension is new' wording below is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 - **Problem:** Erdős #376 — are there infinitely many n with
   gcd(binomial(2n, n), 105) = 1?
 - **Claim:** exhaustive census through 10^120: 95,861 values including 0
